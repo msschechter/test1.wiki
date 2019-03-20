@@ -1,1 +1,2 @@
 Welcome to the test1 wiki!
+page is at [[P3|P3]]
